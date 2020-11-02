@@ -11,3 +11,7 @@ I documented the same analytics for both the Linear Regression model and the Neu
 
 For the Neural Network I tried to control for overfitting by adding a Dropout Regularization layer between my first and second layers. The results I received on the training set were an overall loss of 0.8359 and an MSE of 0.8268. On the test set I received a loss of 0.8519 and an MSE if 0.844. I interpret this as the model overfitting to the data, however, I am even more surprised that the analytics are higher than those of the Linear Regression Model. The potential reasons for the metrics could be the scope of the data I chose, there were only 9547 rows of data and I chose to use 4 columns, Summer, Spring, Winter, and Autumn. Adding more cities to the data may allow the models (especially the Neural Network) to make better predictions by decreasing the overall loss and MSE. 
 
+![Linear Regression Training set loss Visualization](https://github.com/git-ekeh/canadian_cities_nn/blob/main/linear_regression.png)
+
+![Neural Network Training set loss Visualization](https://github.com/git-ekeh/canadian_cities_nn/blob/main/neural_net_loss.png)
+
